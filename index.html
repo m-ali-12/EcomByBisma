@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== SEO META TAGS ===== -->
+  <title>Ali Hassan | Flutter Developer & Mobile App Specialist | Pakistan</title>
+  <meta name="description" content="Ali Hassan is a senior Flutter developer from Pakistan specializing in cross-platform mobile app development, Dart, Firebase, REST APIs, and UI/UX design for iOS and Android." />
+  <meta name="keywords" content="Flutter developer, Dart developer, mobile app developer, cross-platform apps, iOS Android developer, Firebase developer, Pakistan developer, Ali Hassan portfolio" />
+  <meta name="author" content="Ali Hassan" />
+  <meta name="robots" content="index, follow" />
+  <meta name="language" content="English" />
+  <meta name="revisit-after" content="7 days" />
+
+  <!-- ===== OPEN GRAPH ===== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ali Hassan | Flutter Developer & Mobile App Specialist" />
+  <meta property="og:description" content="Senior Flutter developer crafting beautiful, performant cross-platform apps for iOS & Android. 4+ years of experience with 30+ apps shipped." />
+  <meta property="og:url" content="https://alihassan.dev" />
+  <meta property="og:site_name" content="Ali Hassan Portfolio" />
+  <meta property="og:image" content="https://alihassan.dev/og-image.png" />
+
+  <!-- ===== TWITTER CARD ===== -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ali Hassan | Flutter Developer" />
+  <meta name="twitter:description" content="Senior Flutter developer building world-class mobile apps for iOS & Android." />
+  <meta name="twitter:creator" content="@alihassan_dev" />
+
+  <!-- ===== CANONICAL ===== -->
+  <link rel="canonical" href="https://alihassan.dev" />
+
+  <!-- ===== STRUCTURED DATA ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ali Hassan",
+    "jobTitle": "Senior Flutter Developer",
+    "description": "Cross-platform mobile app developer specializing in Flutter, Dart, Firebase and REST APIs",
+    "url": "https://alihassan.dev",
+    "sameAs": [
+      "https://github.com/alihassan-dev",
+      "https://linkedin.com/in/alihassan-flutter",
+      "https://twitter.com/alihassan_dev"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lahore",
+      "addressCountry": "PK"
+    },
+    "knowsAbout": ["Flutter", "Dart", "Firebase", "Mobile Development", "iOS", "Android", "REST API", "BLoC", "GetX", "Riverpod"]
+  }
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+<!-- ===== MOBILE HEADER ===== -->
+<header class="mobile-header" role="banner" aria-label="Mobile navigation">
+  <div class="hamburger" id="hamburger" aria-label="Toggle menu" role="button" tabindex="0">
+    <span></span><span></span><span></span>
+  </div>
+  <div class="logo-mark">
+    <div class="logo-icon" aria-hidden="true">AH</div>
+    <div class="logo-text">Ali Hassan <span>Flutter Dev</span></div>
+  </div>
+  <div style="width:36px"></div>
+</header>
+
+<div class="overlay" id="overlay" aria-hidden="true"></div>
+
+<!-- ===== SIDEBAR ===== -->
+<aside class="sidebar" id="sidebar" role="navigation" aria-label="Main navigation">
+  <div class="sidebar-logo">
+    <div class="logo-mark">
+      <div class="logo-icon" aria-hidden="true">AH</div>
+      <div class="logo-text">Ali Hassan <span>Senior Flutter Dev</span></div>
+    </div>
+  </div>
+
+  <nav class="sidebar-nav" aria-label="Portfolio sections">
+    <div class="nav-section-label">Main</div>
+    <a class="nav-item active" data-page="home" href="#home" role="menuitem" aria-label="Home">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/>
+      </svg>
+      Dashboard
+    </a>
+    <a class="nav-item" data-page="about" href="#about" role="menuitem" aria-label="About Me">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/>
+      </svg>
+      About Me
+    </a>
+    <a class="nav-item" data-page="skills" href="#skills" role="menuitem" aria-label="Skills">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <polyline points="22,12 18,12 15,21 9,3 6,12 2,12"/>
+      </svg>
+      Skills
+      <span class="nav-badge">12+</span>
+    </a>
+
+    <div class="nav-section-label">Work</div>
+    <a class="nav-item" data-page="projects" href="#projects" role="menuitem" aria-label="Projects">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+      </svg>
+      Projects
+      <span class="nav-badge">8</span>
+    </a>
+    <a class="nav-item" data-page="experience" href="#experience" role="menuitem" aria-label="Experience">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/>
+      </svg>
+      Experience
+    </a>
+    <a class="nav-item" data-page="education" href="#education" role="menuitem" aria-label="Education">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+      </svg>
+      Education
+    </a>
+
+    <div class="nav-section-label">More</div>
+    <a class="nav-item" data-page="testimonials" href="#testimonials" role="menuitem" aria-label="Testimonials">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+      </svg>
+      Testimonials
+    </a>
+    <a class="nav-item" data-page="contact" href="#contact" role="menuitem" aria-label="Contact">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+      </svg>
+      Contact
+    </a>
+  </nav>
+
+  <div class="sidebar-footer">
+    <div class="sidebar-status">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span>Available for work</span>
+    </div>
+  </div>
+</aside>
+
+<!-- ===== MAIN WRAPPER ===== -->
+<main class="main-wrapper" role="main">
+
+  <!-- ============================================================ -->
+  <!-- HOME / DASHBOARD PAGE -->
+  <!-- ============================================================ -->
+  <section class="page-section active" id="home" aria-label="Home dashboard">
+
+    <div class="page-header fade-in">
+      <div class="page-header-tag">Portfolio</div>
+      <h1 class="page-title">Flutter <span class="highlight">Developer</span></h1>
+      <p class="page-subtitle">Building exceptional cross-platform mobile experiences since 2020.</p>
+    </div>
+
+    <!-- STATS ROW -->
+    <div class="grid-4 fade-in stagger-1" style="margin-bottom:24px;" role="list" aria-label="Career statistics">
+      <div class="stat-card" role="listitem">
+        <div class="stat-icon red" aria-hidden="true">📱</div>
+        <div>
+          <div class="stat-value" data-count="30" data-suffix="+">0+</div>
+          <div class="stat-label">Apps Shipped</div>
+        </div>
+      </div>
+      <div class="stat-card" role="listitem">
+        <div class="stat-icon pink" aria-hidden="true">⭐</div>
+        <div>
+          <div class="stat-value" data-count="4" data-suffix=" yrs">0 yrs</div>
+          <div class="stat-label">Experience</div>
+        </div>
+      </div>
+      <div class="stat-card" role="listitem">
+        <div class="stat-icon dark" aria-hidden="true">🤝</div>
+        <div>
+          <div class="stat-value" data-count="18" data-suffix="+">0+</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+      </div>
+      <div class="stat-card" role="listitem">
+        <div class="stat-icon red" aria-hidden="true">☕</div>
+        <div>
+          <div class="stat-value" data-count="2400" data-suffix="+">0+</div>
+          <div class="stat-label">Coffees Consumed</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FEATURED + MINI STATS -->
+    <div class="grid-2 fade-in stagger-2" style="margin-bottom:24px;">
+      <!-- About Preview Card -->
+      <div class="card" style="grid-column: span 1;">
+        <div style="display:flex;align-items:center;gap:16px;margin-bottom:18px;">
+          <div style="width:56px;height:56px;border-radius:14px;background:var(--gradient-main);display:flex;align-items:center;justify-content:center;font-size:26px;flex-shrink:0;box-shadow:0 4px 20px rgba(139,26,46,0.4);" aria-hidden="true">👨‍💻</div>
+          <div>
+            <div class="card-title">Ali Hassan</div>
+            <div class="card-subtitle">Senior Flutter Developer · Lahore, PK</div>
+          </div>
+          <div class="glow-dot" style="margin-left:auto;" aria-label="Online status indicator"></div>
+        </div>
+        <p style="font-size:13px;color:var(--text-secondary);line-height:1.8;margin-bottom:16px;">
+          Passionate Flutter developer with 4+ years building beautiful, high-performance cross-platform apps. I turn ideas into pixel-perfect mobile experiences for iOS and Android.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          <span class="chip">Flutter</span>
+          <span class="chip">Dart</span>
+          <span class="chip">Firebase</span>
+          <span class="chip">BLoC</span>
+          <span class="chip">GetX</span>
+        </div>
+      </div>
+
+      <!-- Quick Skills Preview -->
+      <div class="card">
+        <div class="card-title" style="margin-bottom:16px;">Core Expertise</div>
+        <div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Flutter / Dart</span>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="95" style="width:0%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Firebase &amp; Backend</span>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="88" style="width:0%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">State Management</span>
+              <span class="skill-percent">92%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="92" style="width:0%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">UI/UX Design</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="80" style="width:0%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RECENT PROJECTS PREVIEW -->
+    <div class="card fade-in stagger-3">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;">
+        <div class="card-title">Recent Projects</div>
+        <button class="btn btn-outline" style="padding:8px 14px;font-size:12px;" onclick="navigateTo('projects')" aria-label="View all projects">View All →</button>
+      </div>
+      <div class="grid-3" role="list" aria-label="Recent projects preview">
+        <div style="padding:16px;background:rgba(139,26,46,0.1);border-radius:12px;border:1px solid var(--border);" role="listitem">
+          <div style="font-size:28px;margin-bottom:10px;" aria-hidden="true">🛒</div>
+          <div style="font-size:14px;font-weight:600;color:var(--text-primary);margin-bottom:4px;">ShopEase</div>
+          <div style="font-size:12px;color:var(--text-muted);">E-Commerce Flutter App</div>
+        </div>
+        <div style="padding:16px;background:rgba(139,26,46,0.1);border-radius:12px;border:1px solid var(--border);" role="listitem">
+          <div style="font-size:28px;margin-bottom:10px;" aria-hidden="true">🏥</div>
+          <div style="font-size:14px;font-weight:600;color:var(--text-primary);margin-bottom:4px;">MedTrack</div>
+          <div style="font-size:12px;color:var(--text-muted);">Healthcare Management App</div>
+        </div>
+        <div style="padding:16px;background:rgba(139,26,46,0.1);border-radius:12px;border:1px solid var(--border);" role="listitem">
+          <div style="font-size:28px;margin-bottom:10px;" aria-hidden="true">💬</div>
+          <div style="font-size:14px;font-weight:600;color:var(--text-primary);margin-bottom:4px;">ChatFlow</div>
+          <div style="font-size:12px;color:var(--text-muted);">Real-Time Messaging App</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA ROW -->
+    <div style="display:flex;gap:14px;margin-top:24px;flex-wrap:wrap;" class="fade-in stagger-4">
+      <button class="btn btn-primary" onclick="navigateTo('contact')" aria-label="Hire Ali Hassan">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Hire Me Now
+      </button>
+      <button class="btn btn-outline" onclick="navigateTo('projects')" aria-label="View portfolio projects">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        View Projects
+      </button>
+      <a href="Ali_Hassan_Flutter_Developer_CV.pdf" class="btn btn-outline" download aria-label="Download CV">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Download CV
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- ABOUT PAGE -->
+  <!-- ============================================================ -->
+  <section class="page-section" id="about" aria-label="About Ali Hassan">
+    <div class="page-header fade-in">
+      <div class="page-header-tag">Who I Am</div>
+      <h2 class="page-title">About <span class="highlight">Me</span></h2>
+      <p class="page-subtitle">A little bit about my background, passions and what drives me.</p>
+    </div>
+
+    <div class="card fade-in stagger-1" style="margin-bottom:24px;">
+      <div class="about-hero">
+        <div class="avatar-wrap">
+          <div class="avatar" role="img" aria-label="Ali Hassan profile picture">
+            👨‍💻
+            <div class="avatar-badge" aria-hidden="true">🚀</div>
+          </div>
+        </div>
+        <div>
+          <h2 class="about-name">Ali Hassan</h2>
+          <div class="about-role">Senior Flutter Developer &amp; Mobile Specialist</div>
+          <div class="about-location">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Lahore, Punjab, Pakistan
+          </div>
+          <p class="about-bio">
+            I'm a passionate Flutter developer with 4+ years of experience crafting beautiful, high-performance mobile applications. I specialize in building cross-platform apps that feel truly native on both iOS and Android. My approach combines clean architecture with stunning UI to deliver apps that users actually love.
+            <br/><br/>
+            When I'm not coding, you'll find me exploring the latest Flutter updates, contributing to open-source, or mentoring junior developers in the local tech community.
+          </p>
+          <div class="about-social">
+            <a href="https://github.com/alihassan-dev" class="social-btn" target="_blank" rel="noopener noreferrer" aria-label="Visit GitHub profile">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="https://linkedin.com/in/alihassan-flutter" class="social-btn" target="_blank" rel="noopener noreferrer" aria-label="Visit LinkedIn profile">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://twitter.com/alihassan_dev" class="social-btn" target="_blank" rel="noopener noreferrer" aria-label="Visit Twitter profile">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+              Twitter
+            </a>
+            <a href="https://pub.dev/publishers/alihassan.dev" class="social-btn" target="_blank" rel="noopener noreferrer" aria-label="Visit pub.dev profile">
+              <span style="font-size:13px;font-weight:700;" aria-hidden="true">pub.dev</span>
+              Pub.dev
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Personal Details -->
+    <div class="grid-2 fade-in stagger-2" style="margin-bottom:24px;">
+      <div class="card">
+        <div class="card-title" style="margin-bottom:16px;">Personal Details</div>
+        <div style="display:grid;gap:12px;">
+          <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);">
+            <span style="font-size:13px;color:var(--text-muted);">Full Name</span>
+            <span style="font-size:13px;font-weight:500;">Ali Hassan</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);">
+            <span style="font-size:13px;color:var(--text-muted);">Birthday</span>
+            <span style="font-size:13px;font-weight:500;">March 15, 1998</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);">
+            <span style="font-size:13px;color:var(--text-muted);">Location</span>
+            <span style="font-size:13px;font-weight:500;">Lahore, Pakistan</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);">
+            <span style="font-size:13px;color:var(--text-muted);">Email</span>
+            <span style="font-size:13px;font-weight:500;">ali@alihassan.dev</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;padding:10px 0;">
+            <span style="font-size:13px;color:var(--text-muted);">Availability</span>
+            <span style="font-size:13px;font-weight:500;color:#22c55e;">✓ Open to Work</span>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title" style="margin-bottom:16px;">What I Do Best</div>
+        <div style="display:grid;gap:12px;">
+          <div style="padding:14px;background:rgba(139,26,46,0.1);border-radius:10px;border:1px solid var(--border);">
+            <div style="font-size:22px;margin-bottom:6px;" aria-hidden="true">📱</div>
+            <div style="font-size:13px;font-weight:600;margin-bottom:3px;">Cross-Platform Development</div>
+            <div style="font-size:12px;color:var(--text-muted);">One codebase, native performance on iOS & Android</div>
+          </div>
+          <div style="padding:14px;background:rgba(139,26,46,0.1);border-radius:10px;border:1px solid var(--border);">
+            <div style="font-size:22px;margin-bottom:6px;" aria-hidden="true">🎨</div>
+            <div style="font-size:13px;font-weight:600;margin-bottom:3px;">Pixel-Perfect UI</div>
+            <div style="font-size:12px;color:var(--text-muted);">Translating designs into flawless interfaces</div>
+          </div>
+          <div style="padding:14px;background:rgba(139,26,46,0.1);border-radius:10px;border:1px solid var(--border);">
+            <div style="font-size:22px;margin-bottom:6px;" aria-hidden="true">⚡</div>
+            <div style="font-size:13px;font-weight:600;margin-bottom:3px;">Performance Optimization</div>
+            <div style="font-size:12px;color:var(--text-muted);">60fps apps with minimal battery usage</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Certifications -->
+    <div class="card fade-in stagger-3">
+      <div class="card-title" style="margin-bottom:16px;">Certifications</div>
+      <div style="display:grid;gap:10px;" role="list" aria-label="Professional certifications">
+        <div class="cert-card" role="listitem">
+          <div class="cert-icon" aria-hidden="true">🏆</div>
+          <div>
+            <div class="cert-name">Google Associate Android Developer</div>
+            <div class="cert-issuer">Google Developers Certification</div>
+          </div>
+          <div class="cert-year">2023</div>
+        </div>
+        <div class="cert-card" role="listitem">
+          <div class="cert-icon" aria-hidden="true">📜</div>
+          <div>
+            <div class="cert-name">Flutter & Dart - The Complete Guide</div>
+            <div class="cert-issuer">Udemy — Maximilian Schwarzmüller</div>
+          </div>
+          <div class="cert-year">2022</div>
+        </div>
+        <div class="cert-card" role="listitem">
+          <div class="cert-icon" aria-hidden="true">🔥</div>
+          <div>
+            <div class="cert-name">Firebase Developer Certification</div>
+            <div class="cert-issuer">Google Firebase</div>
+          </div>
+          <div class="cert-year">2022</div>
+        </div>
+        <div class="cert-card" role="listitem">
+          <div class="cert-icon" aria-hidden="true">🎖️</div>
+          <div>
+            <div class="cert-name">Clean Architecture in Flutter</div>
+            <div class="cert-issuer">Reso Coder Academy</div>
+          </div>
+          <div class="cert-year">2023</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- SKILLS PAGE -->
+  <!-- ============================================================ -->
+  <section class="page-section" id="skills" aria-label="Skills and expertise">
+    <div class="page-header fade-in">
+      <div class="page-header-tag">Expertise</div>
+      <h2 class="page-title">My <span class="highlight">Skills</span></h2>
+      <p class="page-subtitle">Technologies and tools I work with every day.</p>
+    </div>
+
+    <div class="grid-2 fade-in stagger-1" style="margin-bottom:24px;">
+      <!-- Flutter Skills -->
+      <div class="card">
+        <div class="card-title" style="margin-bottom:4px;">Flutter Ecosystem</div>
+        <div class="card-subtitle" style="margin-bottom:16px;">Core framework skills</div>
+        <div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">🐦 Flutter Framework</span>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="Flutter Framework proficiency 95%">
+              <div class="progress-fill" data-width="95" style="width:0%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">🎯 Dart Language</span>
+              <span class="skill-percent">93%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="93" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="93" style="width:0%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">🧱 BLoC Pattern</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="90" style="width:0%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">🔥 GetX</span>
+              <span class="skill-percent">92%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="92" style="width:0%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">🎣 Riverpod</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="85" style="width:0%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">🗺️ GoRouter / Navigation</span>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="88" style="width:0%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Backend & Tools -->
+      <div class="card">
+        <div class="card-title" style="margin-bottom:4px;">Backend &amp; Services</div>
+        <div class="card-subtitle" style="margin-bottom:16px;">Backend integration expertise</div>
+        <div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">🔥 Firebase Suite</span>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="88" style="width:0%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">🌐 REST API Integration</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="90" style="width:0%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">📦 SQLite / Hive (Local DB)</span>
+              <span class="skill-percent">82%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="82" style="width:0%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">📡 GraphQL / Dio</span>
+              <span class="skill-percent">78%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="78" style="width:0%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">🔔 Push Notifications (FCM)</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="85" style="width:0%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">🗺️ Google Maps SDK</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" data-width="80" style="width:0%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tools & Other -->
+    <div class="grid-2 fade-in stagger-2" style="margin-bottom:24px;">
+      <div class="card">
+        <div class="card-title" style="margin-bottom:16px;">Dev Tools &amp; Workflow</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;" role="list" aria-label="Development tools">
+          <div style="padding:14px;background:rgba(139,26,46,0.1);border-radius:10px;border:1px solid var(--border);text-align:center;" role="listitem">
+            <div style="font-size:26px;" aria-hidden="true">🛠️</div>
+            <div style="font-size:12px;font-weight:600;margin-top:6px;">VS Code</div>
+          </div>
+          <div style="padding:14px;background:rgba(139,26,46,0.1);border-radius:10px;border:1px solid var(--border);text-align:center;" role="listitem">
+            <div style="font-size:26px;" aria-hidden="true">🐙</div>
+            <div style="font-size:12px;font-weight:600;margin-top:6px;">Git / GitHub</div>
+          </div>
+          <div style="padding:14px;background:rgba(139,26,46,0.1);border-radius:10px;border:1px solid var(--border);text-align:center;" role="listitem">
+            <div style="font-size:26px;" aria-hidden="true">🎨</div>
+            <div style="font-size:12px;font-weight:600;margin-top:6px;">Figma</div>
+          </div>
+          <div style="padding:14px;background:rgba(139,26,46,0.1);border-radius:10px;border:1px solid var(--border);text-align:center;" role="listitem">
+            <div style="font-size:26px;" aria-hidden="true">🐳</div>
+            <div style="font-size:12px;font-weight:600;margin-top:6px;">Docker</div>
+          </div>
+          <div style="padding:14px;background:rgba(139,26,46,0.1);border-radius:10px;border:1px solid var(--border);text-align:center;" role="listitem">
+            <div style="font-size:26px;" aria-hidden="true">🧪</div>
+            <div style="font-size:12px;font-weight:600;margin-top:6px;">Flutter Test</div>
+          </div>
+          <div style="padding:14px;background:rgba(139,26,46,0.1);border-radius:10px;border:1px solid var(--border);text-align:center;" role="listitem">
+            <div style="font-size:26px;" aria-hidden="true">⚙️</div>
+            <div style="font-size:12px;font-weight:600;margin-top:6px;">CI/CD (Codemagic)</div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title" style="margin-bottom:16px;">Platform &amp; Architecture</div>
+        <div style="display:grid;gap:10px;">
+          <div style="display:flex;align-items:center;gap:12px;padding:12px;background:rgba(139,26,46,0.1);border-radius:10px;border:1px solid var(--border);">
+            <span style="font-size:24px;" aria-hidden="true">🍎</span>
+            <div>
+              <div style="font-size:13px;font-weight:600;">iOS Development</div>
+              <div style="font-size:11px;color:var(--text-muted);">Xcode, TestFlight, App Store</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:12px;background:rgba(139,26,46,0.1);border-radius:10px;border:1px solid var(--border);">
+            <span style="font-size:24px;" aria-hidden="true">🤖</span>
+            <div>
+              <div style="font-size:13px;font-weight:600;">Android Development</div>
+              <div style="font-size:11px;color:var(--text-muted);">Android Studio, Play Console</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:12px;background:rgba(139,26,46,0.1);border-radius:10px;border:1px solid var(--border);">
+            <span style="font-size:24px;" aria-hidden="true">🏛️</span>
+            <div>
+              <div style="font-size:13px;font-weight:600;">Clean Architecture</div>
+              <div style="font-size:11px;color:var(--text-muted);">MVVM, Repository Pattern, DDD</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:12px;background:rgba(139,26,46,0.1);border-radius:10px;border:1px solid var(--border);">
+            <span style="font-size:24px;" aria-hidden="true">💳</span>
+            <div>
+              <div style="font-size:13px;font-weight:600;">Payment Integration</div>
+              <div style="font-size:11px;color:var(--text-muted);">Stripe, JazzCash, EasyPaisa</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PROJECTS PAGE -->
+  <!-- ============================================================ -->
+  <section class="page-section" id="projects" aria-label="Portfolio projects">
+    <div class="page-header fade-in">
+      <div class="page-header-tag">Work</div>
+      <h2 class="page-title">My <span class="highlight">Projects</span></h2>
+      <p class="page-subtitle">A showcase of apps I've built for clients and personal projects.</p>
+    </div>
+
+    <div class="grid-auto fade-in stagger-1" role="list" aria-label="Project portfolio">
+      <!-- Project 1 -->
+      <article class="project-card" role="listitem" aria-label="ShopEase project">
+        <div class="project-thumbnail">
+          <div class="project-thumb-icon" aria-hidden="true">🛒</div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="chip">Flutter</span>
+            <span class="chip">Firebase</span>
+            <span class="chip">GetX</span>
+            <span class="chip">Stripe</span>
+          </div>
+          <h3 class="project-title">ShopEase — E-Commerce App</h3>
+          <p class="project-desc">Full-featured e-commerce app with real-time inventory, Stripe payments, wishlist, order tracking, and push notifications. 10K+ downloads on Play Store.</p>
+          <div class="project-links">
+            <a href="#" class="btn btn-primary" style="padding:9px 16px;font-size:12px;" aria-label="View ShopEase on Play Store">Play Store</a>
+            <a href="#" class="btn btn-outline" style="padding:9px 16px;font-size:12px;" aria-label="View ShopEase source code">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card" role="listitem" aria-label="MedTrack project">
+        <div class="project-thumbnail" style="background:linear-gradient(135deg,#1a3a6b,#0d1f3c);">
+          <div class="project-thumb-icon" aria-hidden="true">🏥</div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="chip">Flutter</span>
+            <span class="chip">Firestore</span>
+            <span class="chip">BLoC</span>
+          </div>
+          <h3 class="project-title">MedTrack — Healthcare App</h3>
+          <p class="project-desc">Healthcare management app for doctors and patients. Appointment booking, digital prescriptions, medical records, and teleconsultation features.</p>
+          <div class="project-links">
+            <a href="#" class="btn btn-primary" style="padding:9px 16px;font-size:12px;" aria-label="View MedTrack case study">Case Study</a>
+            <a href="#" class="btn btn-outline" style="padding:9px 16px;font-size:12px;" aria-label="View MedTrack source code">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card" role="listitem" aria-label="ChatFlow project">
+        <div class="project-thumbnail" style="background:linear-gradient(135deg,#1a2a3a,#0d1520);">
+          <div class="project-thumb-icon" aria-hidden="true">💬</div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="chip">Flutter</span>
+            <span class="chip">WebSocket</span>
+            <span class="chip">Riverpod</span>
+          </div>
+          <h3 class="project-title">ChatFlow — Messaging App</h3>
+          <p class="project-desc">Real-time messaging app with end-to-end encryption, group chats, voice notes, media sharing, and read receipts. WhatsApp-level features.</p>
+          <div class="project-links">
+            <a href="#" class="btn btn-primary" style="padding:9px 16px;font-size:12px;" aria-label="View ChatFlow demo">Live Demo</a>
+            <a href="#" class="btn btn-outline" style="padding:9px 16px;font-size:12px;" aria-label="View ChatFlow source code">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="project-card" role="listitem" aria-label="RideGo project">
+        <div class="project-thumbnail" style="background:linear-gradient(135deg,#1a2a1a,#0d200d);">
+          <div class="project-thumb-icon" aria-hidden="true">🚗</div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="chip">Flutter</span>
+            <span class="chip">Google Maps</span>
+            <span class="chip">Firebase</span>
+          </div>
+          <h3 class="project-title">RideGo — Ride Hailing App</h3>
+          <p class="project-desc">Uber-like ride hailing app with real-time driver tracking, fare estimation, in-app payments, ratings system, and smart route optimization.</p>
+          <div class="project-links">
+            <a href="#" class="btn btn-primary" style="padding:9px 16px;font-size:12px;" aria-label="View RideGo on App Store">App Store</a>
+            <a href="#" class="btn btn-outline" style="padding:9px 16px;font-size:12px;" aria-label="View RideGo source code">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 5 -->
+      <article class="project-card" role="listitem" aria-label="FitPulse project">
+        <div class="project-thumbnail" style="background:linear-gradient(135deg,#2a1a0d,#1a0d05);">
+          <div class="project-thumb-icon" aria-hidden="true">💪</div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="chip">Flutter</span>
+            <span class="chip">SQLite</span>
+            <span class="chip">Charts</span>
+          </div>
+          <h3 class="project-title">FitPulse — Fitness Tracker</h3>
+          <p class="project-desc">Comprehensive fitness tracking app with workout plans, calorie counter, progress charts, wearable integration, and personalized AI recommendations.</p>
+          <div class="project-links">
+            <a href="#" class="btn btn-primary" style="padding:9px 16px;font-size:12px;" aria-label="View FitPulse case study">Case Study</a>
+            <a href="#" class="btn btn-outline" style="padding:9px 16px;font-size:12px;" aria-label="View FitPulse source code">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 6 -->
+      <article class="project-card" role="listitem" aria-label="EduLearn project">
+        <div class="project-thumbnail" style="background:linear-gradient(135deg,#1f1a2a,#100d1a);">
+          <div class="project-thumb-icon" aria-hidden="true">📚</div>
+        </div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="chip">Flutter</span>
+            <span class="chip">Firebase</span>
+            <span class="chip">Video</span>
+          </div>
+          <h3 class="project-title">EduLearn — LMS App</h3>
+          <p class="project-desc">Learning management system with video courses, quizzes, certificates, live sessions, offline downloads, and progress tracking for students.</p>
+          <div class="project-links">
+            <a href="#" class="btn btn-primary" style="padding:9px 16px;font-size:12px;" aria-label="View EduLearn case study">Case Study</a>
+            <a href="#" class="btn btn-outline" style="padding:9px 16px;font-size:12px;" aria-label="View EduLearn source code">GitHub</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- EXPERIENCE PAGE -->
+  <!-- ============================================================ -->
+  <section class="page-section" id="experience" aria-label="Work experience">
+    <div class="page-header fade-in">
+      <div class="page-header-tag">Career</div>
+      <h2 class="page-title">Work <span class="highlight">Experience</span></h2>
+      <p class="page-subtitle">My professional journey and the companies I've worked with.</p>
+    </div>
+
+    <div class="grid-2 fade-in stagger-1">
+      <div class="card" style="grid-column: span 1;">
+        <div class="card-title" style="margin-bottom:20px;">Professional Timeline</div>
+        <div class="timeline" role="list" aria-label="Work history timeline">
+          <div class="timeline-item" role="listitem">
+            <div class="timeline-date">Jan 2023 – Present</div>
+            <div class="timeline-title">Senior Flutter Developer</div>
+            <div class="timeline-company">TechNova Solutions · Lahore, Pakistan</div>
+            <div class="timeline-desc">Leading a team of 5 mobile developers, architecting scalable Flutter apps. Delivered 8 production apps. Introduced BLoC + Clean Architecture company-wide.</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;">
+              <span class="chip">Flutter</span><span class="chip">BLoC</span><span class="chip">Firebase</span><span class="chip">Team Lead</span>
+            </div>
+          </div>
+          <div class="timeline-item" role="listitem">
+            <div class="timeline-date">Jun 2021 – Dec 2022</div>
+            <div class="timeline-title">Flutter Developer</div>
+            <div class="timeline-company">Digital Ark · Remote</div>
+            <div class="timeline-desc">Built 10+ cross-platform mobile apps for clients across the US and UK. Specialized in e-commerce and fintech app development using Flutter & Firebase.</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;">
+              <span class="chip">Flutter</span><span class="chip">GetX</span><span class="chip">REST API</span>
+            </div>
+          </div>
+          <div class="timeline-item" role="listitem">
+            <div class="timeline-date">Feb 2020 – May 2021</div>
+            <div class="timeline-title">Junior Mobile Developer</div>
+            <div class="timeline-company">AppCraft Studios · Lahore, Pakistan</div>
+            <div class="timeline-desc">Started mobile development journey. Built UI components, integrated APIs, and assisted senior developers in delivering quality Flutter applications.</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;">
+              <span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">Android</span>
+            </div>
+          </div>
+          <div class="timeline-item" role="listitem">
+            <div class="timeline-date">Aug 2019 – Jan 2020</div>
+            <div class="timeline-title">Freelance App Developer</div>
+            <div class="timeline-company">Fiverr / Upwork · Remote</div>
+            <div class="timeline-desc">Started freelancing during final year of university. Completed 15+ projects with 5-star ratings on Fiverr. Built foundational business skills alongside technical ones.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Side cards -->
+      <div style="display:flex;flex-direction:column;gap:20px;">
+        <div class="card fade-in stagger-2">
+          <div class="card-title" style="margin-bottom:16px;">Notable Achievements</div>
+          <div style="display:grid;gap:12px;">
+            <div style="display:flex;align-items:center;gap:12px;padding:12px;background:rgba(139,26,46,0.1);border-radius:10px;">
+              <span style="font-size:22px;" aria-hidden="true">🏆</span>
+              <div>
+                <div style="font-size:13px;font-weight:600;">Best App Award 2023</div>
+                <div style="font-size:11px;color:var(--text-muted);">Pakistan Tech Summit</div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;padding:12px;background:rgba(139,26,46,0.1);border-radius:10px;">
+              <span style="font-size:22px;" aria-hidden="true">⭐</span>
+              <div>
+                <div style="font-size:13px;font-weight:600;">Top Rated Plus Seller</div>
+                <div style="font-size:11px;color:var(--text-muted);">Fiverr Platform (2021-2022)</div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;padding:12px;background:rgba(139,26,46,0.1);border-radius:10px;">
+              <span style="font-size:22px;" aria-hidden="true">🎤</span>
+              <div>
+                <div style="font-size:13px;font-weight:600;">Flutter Pakistan Speaker</div>
+                <div style="font-size:11px;color:var(--text-muted);">GDG Lahore DevFest 2023</div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;padding:12px;background:rgba(139,26,46,0.1);border-radius:10px;">
+              <span style="font-size:22px;" aria-hidden="true">📦</span>
+              <div>
+                <div style="font-size:13px;font-weight:600;">3 Open Source Packages</div>
+                <div style="font-size:11px;color:var(--text-muted);">Published on pub.dev</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card fade-in stagger-3">
+          <div class="card-title" style="margin-bottom:16px;">Working Style</div>
+          <div style="display:grid;gap:8px;font-size:13px;color:var(--text-secondary);">
+            <div style="display:flex;align-items:center;gap:10px;"><span style="color:var(--crimson-bright);">→</span> Agile/Scrum methodology</div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="color:var(--crimson-bright);">→</span> TDD (Test-Driven Development)</div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="color:var(--crimson-bright);">→</span> Clean code &amp; SOLID principles</div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="color:var(--crimson-bright);">→</span> Code reviews &amp; mentorship</div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="color:var(--crimson-bright);">→</span> Async-first communication</div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="color:var(--crimson-bright);">→</span> Documentation advocate</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- EDUCATION PAGE -->
+  <!-- ============================================================ -->
+  <section class="page-section" id="education" aria-label="Education background">
+    <div class="page-header fade-in">
+      <div class="page-header-tag">Academic</div>
+      <h2 class="page-title">My <span class="highlight">Education</span></h2>
+      <p class="page-subtitle">Academic qualifications and continuous learning journey.</p>
+    </div>
+
+    <div class="grid-2 fade-in stagger-1" style="margin-bottom:24px;">
+      <div class="card">
+        <div class="card-title" style="margin-bottom:20px;">Formal Education</div>
+        <div class="timeline" role="list" aria-label="Education history">
+          <div class="timeline-item" role="listitem">
+            <div class="timeline-date">2016 – 2020</div>
+            <div class="timeline-title">BS Computer Science</div>
+            <div class="timeline-company">University of Engineering &amp; Technology (UET) · Lahore</div>
+            <div class="timeline-desc">Majored in Software Engineering. Final year project was a cross-platform mobile app for smart home automation using Flutter and IoT. CGPA: 3.7/4.0</div>
+          </div>
+          <div class="timeline-item" role="listitem">
+            <div class="timeline-date">2014 – 2016</div>
+            <div class="timeline-title">FSc Pre-Engineering</div>
+            <div class="timeline-company">Government College University · Lahore</div>
+            <div class="timeline-desc">Completed pre-engineering with distinction. Scored 87% marks. First exposure to programming through C++ and problem-solving competitions.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title" style="margin-bottom:16px;">Online Courses &amp; Training</div>
+        <div style="display:grid;gap:10px;" role="list" aria-label="Online courses completed">
+          <div class="cert-card" role="listitem">
+            <div class="cert-icon" aria-hidden="true">📱</div>
+            <div>
+              <div class="cert-name">The Complete Flutter &amp; Dart Bootcamp</div>
+              <div class="cert-issuer">Udemy · Angela Yu</div>
+            </div>
+            <div class="cert-year">2020</div>
+          </div>
+          <div class="cert-card" role="listitem">
+            <div class="cert-icon" aria-hidden="true">🏛️</div>
+            <div>
+              <div class="cert-name">Flutter Clean Architecture</div>
+              <div class="cert-issuer">Reso Coder</div>
+            </div>
+            <div class="cert-year">2021</div>
+          </div>
+          <div class="cert-card" role="listitem">
+            <div class="cert-icon" aria-hidden="true">🔥</div>
+            <div>
+              <div class="cert-name">Advanced Firebase &amp; Cloud Functions</div>
+              <div class="cert-issuer">Google Codelabs</div>
+            </div>
+            <div class="cert-year">2022</div>
+          </div>
+          <div class="cert-card" role="listitem">
+            <div class="cert-icon" aria-hidden="true">🧪</div>
+            <div>
+              <div class="cert-name">Flutter Testing Masterclass</div>
+              <div class="cert-issuer">Very Good Ventures</div>
+            </div>
+            <div class="cert-year">2023</div>
+          </div>
+          <div class="cert-card" role="listitem">
+            <div class="cert-icon" aria-hidden="true">🎯</div>
+            <div>
+              <div class="cert-name">Design Systems for Flutter</div>
+              <div class="cert-issuer">Flutter Vikings Conference</div>
+            </div>
+            <div class="cert-year">2023</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Languages -->
+    <div class="card fade-in stagger-2">
+      <div class="card-title" style="margin-bottom:16px;">Languages</div>
+      <div class="grid-3" role="list" aria-label="Language proficiencies">
+        <div style="padding:16px;background:rgba(139,26,46,0.1);border-radius:12px;border:1px solid var(--border);text-align:center;" role="listitem">
+          <div style="font-size:28px;" aria-hidden="true">🇵🇰</div>
+          <div style="font-size:14px;font-weight:600;margin-top:8px;">Urdu</div>
+          <div style="font-size:11px;color:var(--text-muted);">Native</div>
+        </div>
+        <div style="padding:16px;background:rgba(139,26,46,0.1);border-radius:12px;border:1px solid var(--border);text-align:center;" role="listitem">
+          <div style="font-size:28px;" aria-hidden="true">🇬🇧</div>
+          <div style="font-size:14px;font-weight:600;margin-top:8px;">English</div>
+          <div style="font-size:11px;color:var(--text-muted);">Fluent (Professional)</div>
+        </div>
+        <div style="padding:16px;background:rgba(139,26,46,0.1);border-radius:12px;border:1px solid var(--border);text-align:center;" role="listitem">
+          <div style="font-size:28px;" aria-hidden="true">🇸🇦</div>
+          <div style="font-size:14px;font-weight:600;margin-top:8px;">Arabic</div>
+          <div style="font-size:11px;color:var(--text-muted);">Basic</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- TESTIMONIALS PAGE -->
+  <!-- ============================================================ -->
+  <section class="page-section" id="testimonials" aria-label="Client testimonials">
+    <div class="page-header fade-in">
+      <div class="page-header-tag">Social Proof</div>
+      <h2 class="page-title">Client <span class="highlight">Testimonials</span></h2>
+      <p class="page-subtitle">What clients and colleagues say about working with me.</p>
+    </div>
+
+    <div class="grid-2 fade-in stagger-1" style="margin-bottom:24px;">
+      <div class="testimonial-card">
+        <div class="stars" aria-label="5 star rating">★★★★★</div>
+        <p class="testimonial-text">Ali delivered an exceptional Flutter app for our healthcare startup. His attention to detail, clean code, and proactive communication made the whole project a breeze. The app performs flawlessly on both iOS and Android.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">👨‍⚕️</div>
+          <div>
+            <div class="testimonial-name">Dr. James Mitchell</div>
+            <div class="testimonial-role">CEO, MedBridge Inc. · USA</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars" aria-label="5 star rating">★★★★★</div>
+        <p class="testimonial-text">Working with Ali was a pleasure. He took our complex e-commerce requirements and turned them into a beautiful, fast app. Our user engagement increased by 40% after launch. Highly recommend!</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">👩‍💼</div>
+          <div>
+            <div class="testimonial-name">Sarah Thompson</div>
+            <div class="testimonial-role">Product Manager, ShopNow · UK</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars" aria-label="5 star rating">★★★★★</div>
+        <p class="testimonial-text">Ali is one of the most talented Flutter developers I've come across. His understanding of state management, Firebase, and clean architecture is exceptional. Our app's codebase is maintainable and scalable.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">👨‍💻</div>
+          <div>
+            <div class="testimonial-name">Hamza Malik</div>
+            <div class="testimonial-role">CTO, TechNova Solutions · Pakistan</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars" aria-label="5 star rating">★★★★★</div>
+        <p class="testimonial-text">I hired Ali for a ride-hailing app with Google Maps integration. He delivered on time and on budget — an absolute professional. The real-time tracking feature works perfectly. 10/10 would hire again.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">🧑‍💼</div>
+          <div>
+            <div class="testimonial-name">Ahmed Al-Rashid</div>
+            <div class="testimonial-role">Founder, RideGo · UAE</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Summary Stats -->
+    <div class="card fade-in stagger-2">
+      <div class="grid-4" style="text-align:center;" role="list" aria-label="Client satisfaction statistics">
+        <div role="listitem">
+          <div style="font-family:var(--font-display);font-size:36px;font-weight:800;color:var(--crimson-bright);">4.9</div>
+          <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">Avg Rating</div>
+          <div style="color:#f59e0b;font-size:14px;margin-top:4px;" aria-label="4.9 out of 5 stars">★★★★★</div>
+        </div>
+        <div role="listitem">
+          <div style="font-family:var(--font-display);font-size:36px;font-weight:800;color:var(--crimson-bright);">18+</div>
+          <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">Satisfied Clients</div>
+        </div>
+        <div role="listitem">
+          <div style="font-family:var(--font-display);font-size:36px;font-weight:800;color:var(--crimson-bright);">100%</div>
+          <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">On-Time Delivery</div>
+        </div>
+        <div role="listitem">
+          <div style="font-family:var(--font-display);font-size:36px;font-weight:800;color:var(--crimson-bright);">85%</div>
+          <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">Repeat Clients</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- CONTACT PAGE -->
+  <!-- ============================================================ -->
+  <section class="page-section" id="contact" aria-label="Contact Ali Hassan">
+    <div class="page-header fade-in">
+      <div class="page-header-tag">Get In Touch</div>
+      <h2 class="page-title">Contact <span class="highlight">Me</span></h2>
+      <p class="page-subtitle">Have a project in mind? Let's build something amazing together.</p>
+    </div>
+
+    <div class="grid-2 fade-in stagger-1">
+      <!-- Contact Info -->
+      <div style="display:flex;flex-direction:column;gap:16px;">
+        <div class="card">
+          <div class="card-title" style="margin-bottom:16px;">Let's Connect</div>
+          <p style="font-size:14px;color:var(--text-secondary);line-height:1.8;margin-bottom:20px;">
+            I'm currently available for freelance projects, full-time positions, and consulting work. Whether you need a Flutter app from scratch or want to improve an existing one, I'd love to hear from you.
+          </p>
+          <div style="display:grid;gap:12px;">
+            <a href="mailto:ali@alihassan.dev" style="display:flex;align-items:center;gap:14px;padding:14px;background:rgba(139,26,46,0.1);border-radius:12px;border:1px solid var(--border);transition:var(--transition);" onmouseover="this.style.borderColor='var(--crimson-bright)'" onmouseout="this.style.borderColor='var(--border)'" aria-label="Send email to Ali Hassan">
+              <div style="width:42px;height:42px;border-radius:10px;background:rgba(139,26,46,0.3);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;" aria-hidden="true">📧</div>
+              <div>
+                <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;">Email</div>
+                <div style="font-size:14px;font-weight:500;">ali@alihassan.dev</div>
+              </div>
+            </a>
+            <a href="tel:+923001234567" style="display:flex;align-items:center;gap:14px;padding:14px;background:rgba(139,26,46,0.1);border-radius:12px;border:1px solid var(--border);transition:var(--transition);" onmouseover="this.style.borderColor='var(--crimson-bright)'" onmouseout="this.style.borderColor='var(--border)'" aria-label="Call Ali Hassan">
+              <div style="width:42px;height:42px;border-radius:10px;background:rgba(139,26,46,0.3);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;" aria-hidden="true">📱</div>
+              <div>
+                <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;">Phone / WhatsApp</div>
+                <div style="font-size:14px;font-weight:500;">+92 300 1234567</div>
+              </div>
+            </a>
+            <div style="display:flex;align-items:center;gap:14px;padding:14px;background:rgba(139,26,46,0.1);border-radius:12px;border:1px solid var(--border);">
+              <div style="width:42px;height:42px;border-radius:10px;background:rgba(139,26,46,0.3);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;" aria-hidden="true">📍</div>
+              <div>
+                <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;">Location</div>
+                <div style="font-size:14px;font-weight:500;">Lahore, Punjab, Pakistan</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title" style="margin-bottom:12px;">Response Time</div>
+          <div style="display:flex;align-items:center;gap:10px;padding:12px;background:rgba(34,197,94,0.1);border-radius:10px;border:1px solid rgba(34,197,94,0.2);">
+            <span style="font-size:20px;" aria-hidden="true">⚡</span>
+            <div style="font-size:13px;color:#86efac;">Usually responds within <strong>2–4 hours</strong> on weekdays</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="card">
+        <div class="card-title" style="margin-bottom:20px;">Send a Message</div>
+        <form id="contactForm" novalidate aria-label="Contact form">
+          <div class="grid-2" style="gap:14px;">
+            <div class="form-group">
+              <label class="form-label" for="fname">First Name</label>
+              <input class="form-input" id="fname" type="text" placeholder="John" required aria-required="true" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="lname">Last Name</label>
+              <input class="form-input" id="lname" type="text" placeholder="Doe" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address</label>
+            <input class="form-input" id="email" type="email" placeholder="john@example.com" required aria-required="true" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="subject">Subject</label>
+            <input class="form-input" id="subject" type="text" placeholder="Flutter App Development" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">Message</label>
+            <textarea class="form-textarea" id="message" placeholder="Tell me about your project..." required aria-required="true"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center;" aria-label="Send message">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22,2 15,22 11,13 2,9"/></svg>
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main><!-- end .main-wrapper -->
+
+<script src="js/main.js"></script>
+<script>
+  // Animate progress bars on skills page load
+  document.addEventListener('DOMContentLoaded', () => {
+    const allFills = document.querySelectorAll('.progress-fill[data-width]');
+    // Start all bars at 0
+    allFills.forEach(f => f.style.width = '0%');
+    // When switching to home, start home bars
+    setTimeout(() => {
+      document.querySelectorAll('#home .progress-fill[data-width]').forEach(f => {
+        f.style.width = f.dataset.width + '%';
+      });
+    }, 300);
+  });
+</script>
+</body>
+</html>
